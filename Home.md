@@ -41,13 +41,6 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 ## Where to Get the Executables?
 
-### Released Candidates:
-- **Location:**
-  - Navigate to the [**Releases**](../releases) section of the repository.
-- **Details:**
-  - This section **will** contain stable versions of the application.
-  - Download the desired release by clicking on the relevant version.
-
 ### Bleeding Edge Candidates:
 - **Location:**
   - Navigate to the [**Actions**](../actions) section of the repository.
@@ -57,6 +50,13 @@ PictoPy is an advanced multimedia management application designed to streamline 
   - Scroll down to find a download icon (often labeled as "Artifacts").
   - Click on the download icon to download a zip file.
   - Extract the zip file to access the executable files.
+
+### Released Candidates: [Releases are yet to be made]
+- **Location:**
+  - Navigate to the [**Releases**](../releases) section of the repository.
+- **Details:**
+  - This section **will** contain stable versions of the application.
+  - Download the desired release by clicking on the relevant version.
 
 ---
 
