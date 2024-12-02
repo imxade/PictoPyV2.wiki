@@ -28,6 +28,14 @@ PictoPy is an advanced multimedia management application designed to streamline 
 - **Dynamic UI:** The frontend is designed to provide a fluid user experience, with real-time updates and interactive elements.
 - **Enhanced Media Operations:** Perform advanced media operations, such as hiding, deleting, and restoring files, directly from the web interface.
 
+### How is it different from V1?
+
+- **Compact Standalone Executables**: Under 300MB, ready for end users, supporting both image and video classification.  
+- **Simple Media Gallery**: Displays all media from the user's home directory with a straightforward navigation interface covering all screen size.  
+- **Streamlined Codebase**: Smaller, simpler codebase with significantly fewer dependencies, leveraging a minimal stack (Python and vanilla JS) to lower the entry barrier.  
+- **Content-Based Identification**: Uses content as a unique identifier instead of file paths, avoiding reprocessing when paths change and collision.  
+- **Optimized Database Operations**: Relies on a single database with fast and less frequent operations.  
+
 ----
 
 https://github.com/user-attachments/assets/ad343798-92c5-49be-bf1e-98ff4c7862cf
