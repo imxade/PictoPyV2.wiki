@@ -28,12 +28,12 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 | Feature                        | Description                                                                                     |
 |--------------------------------|-------------------------------------------------------------------------------------------------|
-| Compact Standalone Executables  | Under 300MB, ready for end users, supporting both image and video classification.             |
+| Standalone Executables  | Under 300MB, **ready for end users**, supporting both image and video classification.             |
 | Simple Media Gallery            | Displays all media from the user's home directory with a straightforward navigation interface covering all screen sizes. |
 | Streamlined Codebase           | Smaller, simpler codebase with significantly fewer dependencies, leveraging a minimal stack (Python and vanilla JS) to lower the entry barrier. |
 | Content-Based Identification    | Uses content as a unique identifier instead of file paths, avoiding reprocessing when paths change and collision. |
 | Optimized Database Operations   | Relies on a single database with fast and less frequent operations.                             |
-| No Facial Tagging              | Reducing executable size by approximately 60%.                                                |
+| No Facial Tagging              | Reducing executable size by approximately 60%. A proper import from V1 will still result in reduced bundle size compared to V1. |
 
 ----
 
