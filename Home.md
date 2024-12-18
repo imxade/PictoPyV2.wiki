@@ -14,22 +14,26 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 > To Jump Into Other Sections Of Documentation, **Follow The Sidebar →**
 
-### Key Features
+## Key Features
 
-- **Offline Functionality:** Once downloaded, nothing gets in or out of the local machine, including image processing models.
-- **Media Viewing:** Effortlessly display images and videos, organized by directory or content.
-- **Media Management:** Easily hide, delete, and restore media files with intuitive controls.
-- **Organizational Tools:** Group media into categories and manage their visibility with AI models.
-- **Interactive User Interface:** Enjoy a responsive, card-based layout with interactive media display and playback.
+| Feature                        | Description                                                                                     |
+|--------------------------------|-------------------------------------------------------------------------------------------------|
+| Offline Functionality          | Once downloaded, nothing gets in or out of the local machine, including image processing models. |
+| Media Viewing                  | Effortlessly display images and videos, organized by directory or content.                     |
+| Media Management               | Easily hide, delete, and restore media files with intuitive controls.                          |
+| Organizational Tools           | Group media into categories and manage their visibility with AI models.                        |
+| Interactive User Interface     | Enjoy a responsive, card-based layout with interactive media display and playback.             |
 
-### How is it different from V1?
+## How is it different from V1?
 
-- **Compact Standalone Executables**: Under 300MB, ready for end users, supporting both image and video classification.  
-- **Simple Media Gallery**: Displays all media from the user's home directory with a straightforward navigation interface covering all screen size.  
-- **Streamlined Codebase**: Smaller, simpler codebase with significantly fewer dependencies, leveraging a minimal stack (Python and vanilla JS) to lower the entry barrier.  
-- **Content-Based Identification**: Uses content as a unique identifier instead of file paths, avoiding reprocessing when paths change and collision.  
-- **Optimized Database Operations**: Relies on a single database with fast and less frequent operations.  
-- **No facial tagging**: Reducing executable size by ~60%.
+| Feature                        | Description                                                                                     |
+|--------------------------------|-------------------------------------------------------------------------------------------------|
+| Compact Standalone Executables  | Under 300MB, ready for end users, supporting both image and video classification.             |
+| Simple Media Gallery            | Displays all media from the user's home directory with a straightforward navigation interface covering all screen sizes. |
+| Streamlined Codebase           | Smaller, simpler codebase with significantly fewer dependencies, leveraging a minimal stack (Python and vanilla JS) to lower the entry barrier. |
+| Content-Based Identification    | Uses content as a unique identifier instead of file paths, avoiding reprocessing when paths change and collision. |
+| Optimized Database Operations   | Relies on a single database with fast and less frequent operations.                             |
+| No Facial Tagging              | Reducing executable size by approximately 60%.                                                |
 
 ----
 
