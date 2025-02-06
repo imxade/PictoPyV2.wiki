@@ -32,8 +32,8 @@ PictoPy is an advanced multimedia management application designed to streamline 
 | Simple Media Gallery            | Displays all media from the user's home directory with a straightforward navigation interface covering all screen sizes. |
 | Streamlined Codebase           | Smaller, simpler codebase with significantly fewer dependencies, leveraging a minimal stack (Python and vanilla JS) to lower the entry barrier. |
 | Content-Based Identification    | Uses content as a unique identifier instead of file paths, avoiding reprocessing when paths change and collision. |
-| Optimized Database Operations   | Relies on a single synchronous database with fast and less frequent operations, due to bulk operation with single query.                             |
-| No Facial Tagging              | Reducing executable size by approximately 60%. A proper import from V1 will still result in reduced bundle size compared to V1. |
+| Optimized Database Operations   | Relies on a single database with less frequent synchronous operations, due to bulk operation with single query.                             |
+| No Facial Tagging              | A proper import from V1 should still result acceptable bundle size. |
 
 ----
 
@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/ad343798-92c5-49be-bf1e-98ff4c7862cf
 |-------------|---------------------------------|
 | Linux       | packages: GLIBC(>=2.31), libxcb       |
 | Windows     | -- |
-| OSX         | *Yet to be declared* |
+| OSX         | *Yet to be tested* |
 
 ----
 
