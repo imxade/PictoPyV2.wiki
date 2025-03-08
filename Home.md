@@ -14,7 +14,7 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 > To Jump Into Other Sections Of Documentation, **Follow The Sidebar →**
 
-## Key Features
+## Features
 
 | Feature                        | Description                                                                                     |
 |--------------------------------|-------------------------------------------------------------------------------------------------|
@@ -23,6 +23,7 @@ PictoPy is an advanced multimedia management application designed to streamline 
 | Media Management               | Easily hide, delete, and restore media files with intuitive controls.                          |
 | Organizational Tools           | Group media into categories and manage their visibility with AI models.                        |
 | Interactive User Interface     | Enjoy a responsive, card-based layout with interactive media display and playback.             |
+| Independent front-end and back-end | Their only point of interaction are routes. So, any of both can be swapped independently as per requirement. |
 
 ## How is it different from V1?
 
