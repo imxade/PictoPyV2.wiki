@@ -8,7 +8,7 @@
 </div>
 
 
-## PictoPy
+## PictoPy V2
 
 PictoPy is an advanced multimedia management application designed to streamline the organization, classification, and manipulation of images and videos. Built with a robust backend using Flask and a dynamic frontend leveraging modern web technologies, PictoPy provides a seamless user experience for managing media files.
 
